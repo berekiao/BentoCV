@@ -1,6 +1,6 @@
 /**
  * CV Block Components
- * 
+ *
  * Rendering components for CV-specific block types
  */
 
@@ -70,7 +70,9 @@ export const CVEducationBlock: React.FC<CVBlockProps> = ({ block }) => {
 
   return (
     <div className="w-full h-full p-4 md:p-6">
-      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-6">{block.title || 'Education'}</h2>
+      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-6">
+        {block.title || 'Education'}
+      </h2>
       <div className="space-y-6 border-l-2 border-stone-200 ml-3 pl-6 relative">
         {items.map((item, idx) => (
           <div key={idx} className="relative">
@@ -97,7 +99,9 @@ export const CVSkillsBlock: React.FC<CVBlockProps> = ({ block }) => {
 
   return (
     <div className="w-full h-full p-4 md:p-6 bg-stone-100 rounded-xl">
-      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-4">{block.title || 'Skills'}</h2>
+      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-4">
+        {block.title || 'Skills'}
+      </h2>
       <div className="space-y-3">
         {skills.map((skill, idx) => (
           <div key={idx} className="flex items-center gap-2">
@@ -124,7 +128,9 @@ export const CVExperienceBlock: React.FC<CVBlockProps> = ({ block }) => {
 
   return (
     <div className="w-full h-full p-4 md:p-6">
-      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-4">{block.title || 'Work Experience'}</h2>
+      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-4">
+        {block.title || 'Work Experience'}
+      </h2>
       <div className="space-y-4">
         {items.map((item, idx) => (
           <div key={idx} className="bg-[#EFECE6] p-4 md:p-6 rounded-xl">
@@ -140,7 +146,9 @@ export const CVExperienceBlock: React.FC<CVBlockProps> = ({ block }) => {
               )}
             </div>
             {item.description && (
-              <p className="text-sm md:text-base text-stone-600 leading-relaxed mt-2">{item.description}</p>
+              <p className="text-sm md:text-base text-stone-600 leading-relaxed mt-2">
+                {item.description}
+              </p>
             )}
           </div>
         ))}
@@ -155,7 +163,9 @@ export const CVContactBlock: React.FC<CVBlockProps> = ({ block }) => {
 
   return (
     <div className="w-full h-full p-4 md:p-6">
-      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-4">{block.title || 'Contact'}</h2>
+      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-4">
+        {block.title || 'Contact'}
+      </h2>
       <ul className="space-y-3">
         {contact?.phone && (
           <li className="flex items-center gap-3">
@@ -186,7 +196,12 @@ export const CVContactBlock: React.FC<CVBlockProps> = ({ block }) => {
             <div className="bg-stone-900 text-white p-1.5 rounded-full">
               <LinkIcon className="w-3 h-3" />
             </div>
-            <a href={contact.website} target="_blank" rel="noopener noreferrer" className="text-sm md:text-base text-blue-600 hover:underline">
+            <a
+              href={contact.website}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm md:text-base text-blue-600 hover:underline"
+            >
               {contact.website}
             </a>
           </li>
@@ -200,7 +215,9 @@ export const CVContactBlock: React.FC<CVBlockProps> = ({ block }) => {
 export const CVSummaryBlock: React.FC<CVBlockProps> = ({ block }) => {
   return (
     <div className="w-full h-full p-4 md:p-6">
-      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-4">{block.title || 'Profile'}</h2>
+      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-4">
+        {block.title || 'Profile'}
+      </h2>
       <div className="bg-[#EFECE6] p-4 md:p-6 rounded-xl">
         <p className="text-sm md:text-base leading-relaxed text-stone-700 whitespace-pre-wrap">
           {block.content || block.cvData?.items?.[0]?.description || 'Your professional summary...'}
@@ -216,7 +233,9 @@ export const CVExpertiseBlock: React.FC<CVBlockProps> = ({ block }) => {
 
   return (
     <div className="w-full h-full p-4 md:p-6 bg-stone-100 rounded-xl">
-      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-4">{block.title || 'Expertise'}</h2>
+      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-4">
+        {block.title || 'Expertise'}
+      </h2>
       <div className="space-y-3">
         {skills.map((skill, idx) => (
           <div key={idx} className="flex items-center gap-2">
@@ -243,7 +262,9 @@ export const CVCertificationBlock: React.FC<CVBlockProps> = ({ block }) => {
 
   return (
     <div className="w-full h-full p-4 md:p-6 bg-stone-100 rounded-xl">
-      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-4">{block.title || 'Certification'}</h2>
+      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-4">
+        {block.title || 'Certification'}
+      </h2>
       <div className="space-y-4 border-l-2 border-stone-200 ml-3 pl-6 relative">
         {items.map((item, idx) => (
           <div key={idx} className="relative">
@@ -267,14 +288,21 @@ export const CVPortfolioBlock: React.FC<CVBlockProps> = ({ block }) => {
 
   return (
     <div className="w-full h-full p-4 md:p-6">
-      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-4">{block.title || 'Portfolio'}</h2>
+      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-4">
+        {block.title || 'Portfolio'}
+      </h2>
       {links.map((link, idx) => (
         <div key={idx} className="flex items-center justify-between mb-3">
           <div>
             <p className="text-base md:text-lg font-medium">{link.platform}</p>
             {link.username && <p className="text-base text-stone-600">{link.username}</p>}
             {link.url && (
-              <a href={link.url} target="_blank" rel="noopener noreferrer" className="text-sm text-blue-600 hover:underline">
+              <a
+                href={link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm text-blue-600 hover:underline"
+              >
                 {link.url}
               </a>
             )}
@@ -291,7 +319,9 @@ export const CVHobbiesBlock: React.FC<CVBlockProps> = ({ block }) => {
 
   return (
     <div className="w-full h-full p-4 md:p-6">
-      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-4">{block.title || 'Hobby & Interest'}</h2>
+      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-4">
+        {block.title || 'Hobby & Interest'}
+      </h2>
       <div className="bg-[#EFECE6] p-4 md:p-6 rounded-xl flex flex-wrap justify-around items-center gap-4">
         {hobbies.map((hobby, idx) => (
           <div key={idx} className="flex flex-col items-center gap-2">
@@ -312,7 +342,9 @@ export const CVReferencesBlock: React.FC<CVBlockProps> = ({ block }) => {
 
   return (
     <div className="w-full h-full p-4 md:p-6">
-      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-4">{block.title || 'Reference'}</h2>
+      <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-4">
+        {block.title || 'Reference'}
+      </h2>
       <div className="bg-[#EFECE6] p-4 md:p-6 rounded-xl grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8">
         {references.map((ref, idx) => (
           <div key={idx} className={idx > 0 ? 'md:pl-8 md:border-l border-stone-300' : ''}>
@@ -326,4 +358,3 @@ export const CVReferencesBlock: React.FC<CVBlockProps> = ({ block }) => {
     </div>
   );
 };
-

@@ -17,10 +17,7 @@ interface ChatInterfaceProps {
   onStartBuilder?: (cvData?: any) => void;
 }
 
-const ChatInterface: React.FC<ChatInterfaceProps> = ({
-  onAnalysisComplete,
-  onStartBuilder,
-}) => {
+const ChatInterface: React.FC<ChatInterfaceProps> = ({ onAnalysisComplete, onStartBuilder }) => {
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
       id: '1',
@@ -134,7 +131,7 @@ const ChatInterface: React.FC<ChatInterfaceProps> = ({
   return (
     <div className="w-full max-w-xl mx-auto mb-12 relative group">
       <div className="absolute -inset-1 bg-gradient-to-r from-emerald-100 via-teal-50 to-emerald-100 rounded-2xl blur opacity-40 group-hover:opacity-60 transition duration-500"></div>
-      
+
       <div className="relative bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.06)] border border-slate-200 flex flex-col overflow-hidden">
         {/* Messages Container */}
         <div className="flex-1 overflow-y-auto max-h-[400px] min-h-[200px] p-4 space-y-4">
@@ -282,4 +279,3 @@ const ChatInterface: React.FC<ChatInterfaceProps> = ({
 };
 
 export default ChatInterface;
-

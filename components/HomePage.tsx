@@ -1,9 +1,5 @@
 import React from 'react';
-import {
-  Menu,
-  ChevronRight,
-  ArrowRight,
-} from 'lucide-react';
+import { Menu, ChevronRight, ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import ChatInterface from './ChatInterface';
 import { createBentoFromCVData } from '../services/storageService';
@@ -128,10 +124,10 @@ const HomePage: React.FC<HomePageProps> = ({ onStart }) => {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="text-5xl md:text-7xl font-medium tracking-tight text-slate-900 leading-[1.1] mb-8"
         >
-          Design Your Dream CV in 
+          Design Your Dream CV in
           <br />
           <span className="inline-flex items-center gap-3 flex-wrap justify-center">
-          Minutes Not Hours.
+            Minutes Not Hours.
             {/* Styled Selection Box */}
             <div className="relative inline-block mx-2">
               {/* Dashed Border Box */}
@@ -234,4 +230,3 @@ const HomePage: React.FC<HomePageProps> = ({ onStart }) => {
 };
 
 export default HomePage;
-

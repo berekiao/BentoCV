@@ -1,6 +1,6 @@
 /**
  * CV Generator Service
- * 
+ *
  * Generates CV blocks from analyzed profile data
  */
 
@@ -393,4 +393,3 @@ export function generateCVSiteData(profileData: CVProfileData): SiteData {
     gridVersion: 1,
   };
 }
-

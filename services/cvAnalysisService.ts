@@ -1,6 +1,6 @@
 /**
  * CV Analysis Service (Mock)
- * 
+ *
  * This service simulates AI analysis of chat messages.
  * In production, this would call Gemini/OpenAI API to extract CV data.
  */
@@ -11,7 +11,9 @@ import { CVProfileData } from './cvGenerator';
  * Mock function to extract CV data from chat messages
  * TODO: Replace with actual AI service (Gemini/OpenAI)
  */
-export function analyzeChatMessages(messages: Array<{ role: string; content: string }>): CVProfileData {
+export function analyzeChatMessages(
+  messages: Array<{ role: string; content: string }>
+): CVProfileData {
   // Combine all user messages
   const userMessages = messages
     .filter((m) => m.role === 'user')
@@ -20,13 +22,17 @@ export function analyzeChatMessages(messages: Array<{ role: string; content: str
 
   // Mock extraction - In production, this would use AI to parse the text
   // For now, we'll create a sample CV based on common patterns
-  
+
   // Extract name (look for "I'm", "My name is", etc.)
-  const nameMatch = userMessages.match(/(?:I'?m|my name is|I am)\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)*)/i);
+  const nameMatch = userMessages.match(
+    /(?:I'?m|my name is|I am)\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)*)/i
+  );
   const name = nameMatch ? nameMatch[1] : 'John Doe';
 
   // Extract job title
-  const jobTitleMatch = userMessages.match(/(?:I'?m a|I work as|position|role).*?([A-Z][a-z]+(?:\s+[A-Z][a-z]+)*)/i);
+  const jobTitleMatch = userMessages.match(
+    /(?:I'?m a|I work as|position|role).*?([A-Z][a-z]+(?:\s+[A-Z][a-z]+)*)/i
+  );
   const jobTitle = jobTitleMatch ? jobTitleMatch[1] : 'Professional';
 
   // Mock data structure - In production, AI would extract this intelligently
@@ -84,11 +90,7 @@ export function analyzeChatMessages(messages: Array<{ role: string; content: str
         url: `https://linkedin.com/in/${name.toLowerCase().replace(/\s+/g, '')}`,
       },
     ],
-    hobbies: [
-      { name: 'Reading' },
-      { name: 'Design' },
-      { name: 'Travel' },
-    ],
+    hobbies: [{ name: 'Reading' }, { name: 'Design' }, { name: 'Travel' }],
   };
 
   return profileData;
@@ -115,7 +117,9 @@ function extractPhone(text: string): string | undefined {
  */
 function extractLocation(text: string): string | undefined {
   // Simple pattern matching for common location formats
-  const locationMatch = text.match(/(?:live in|from|located in|based in)\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)*)/i);
+  const locationMatch = text.match(
+    /(?:live in|from|located in|based in)\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)*)/i
+  );
   return locationMatch ? locationMatch[1] : undefined;
 }
 
@@ -134,4 +138,3 @@ export function hasEnoughData(messages: Array<{ role: string; content: string }>
 
   return hasName && hasContent;
 }
-

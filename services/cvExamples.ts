@@ -1,6 +1,6 @@
 /**
  * CV Examples for Testing
- * 
+ *
  * Pre-written prompts to help users test the CV generation system
  */
 
@@ -98,4 +98,3 @@ Contact:
 Hobbies: Travel, Photography, Reading marketing books`,
   },
 ];
-
