@@ -1,0 +1,187 @@
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BentoCV - Design Your Dream CV in Minutes</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Fraunces:opsz,wght,SOFT@9..144,400,100&amp;display=swap" rel="stylesheet">
+<style>
+body {
+font-family: 'Inter', sans-serif;
+background-color: #FDFDFD;
+}
+/* Custom Grid Background */
+.bg-grid {
+background-size: 40px 40px;
+background-image: linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+-webkit-mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+}
+/* Custom Text Stroke approximation for the "Start Free" style */
+.text-outline-green {
+-webkit-text-stroke: 1.5px #064E3B;
+color: #E6FFFA;
+text-shadow: 2px 2px 0px #064E3B;
+}
+/* Custom font for the playful text */
+.font-display {
+font-family: 'Fraunces', serif;
+font-variation-settings: "SOFT" 100;
+}
+</style></head>
+<body class="text-slate-900 min-h-screen relative overflow-x-hidden selection:bg-emerald-100 selection:text-emerald-900">
+
+    <!-- Grid Background -->
+    <div class="fixed inset-0 bg-grid z-0 pointer-events-none"></div>
+
+    <!-- Navbar -->
+    <nav class="relative z-50 w-full max-w-7xl mx-auto px-6 py-6 flex items-center justify-between">
+        <!-- Logo -->
+        <div class="flex items-center gap-2 cursor-pointer">
+            <div class="flex gap-0.5">
+                <div class="w-2.5 h-2.5 rounded-full bg-emerald-800"></div>
+                <div class="w-2.5 h-2.5 rounded-full bg-emerald-600 -translate-y-1"></div>
+                <div class="w-2.5 h-2.5 rounded-full bg-emerald-800"></div>
+            </div>
+            <span class="text-xl font-medium tracking-tight ml-1">Runix</span>
+        </div>
+
+        <!-- Links -->
+        <div class="hidden md:flex items-center gap-8 text-sm text-slate-500 font-medium">
+            <a href="#" class="hover:text-slate-900 transition-colors">Features</a>
+            <a href="#" class="hover:text-slate-900 transition-colors">Pricing</a>
+            <a href="#" class="hover:text-slate-900 transition-colors">Use Cases</a>
+            <a href="#" class="hover:text-slate-900 transition-colors">Resources</a>
+            <a href="#" class="hover:text-slate-900 transition-colors">Contact</a>
+        </div>
+
+        <!-- Auth -->
+        <div class="hidden md:flex items-center gap-4">
+            <button class="text-sm font-medium text-slate-600 hover:text-slate-900">Sign in</button>
+            <button class="text-sm font-medium bg-emerald-950 text-white px-4 py-2 rounded-lg hover:bg-emerald-900 transition-colors shadow-lg shadow-emerald-900/10">Get started</button>
+        </div>
+        
+        <!-- Mobile Menu Icon -->
+        <button class="md:hidden text-slate-600">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+    </nav>
+
+    <!-- Main Hero -->
+    <main class="relative z-10 w-full max-w-5xl mx-auto px-6 pt-16 pb-24 flex flex-col items-center text-center">
+        
+        <!-- Badge -->
+        <a href="#" class="group inline-flex items-center gap-2 bg-white border border-slate-200 rounded-full p-1 pr-4 shadow-sm hover:border-slate-300 transition-all mb-10">
+            <span class="bg-emerald-900 text-white text-xs font-medium px-2 py-0.5 rounded-full">New</span>
+            <span class="text-sm text-slate-600 font-normal group-hover:text-slate-900">Explore the payroll dashboard</span>
+            <i data-lucide="chevron-right" class="w-3 h-3 text-slate-400"></i>
+        </a>
+
+        <!-- Headline -->
+        <h1 class="text-5xl md:text-7xl font-medium tracking-tight text-slate-900 leading-[1.1] mb-8">
+            Organize Your Work.<br>
+            <span class="inline-flex items-center gap-3 flex-wrap justify-center">
+                Move Faster
+                <!-- Styled Selection Box -->
+                <div class="relative inline-block mx-2">
+                    <!-- Dashed Border Box -->
+                    <div class="absolute -inset-2 border-2 border-dashed border-slate-300 rounded-lg pointer-events-none">
+                        <!-- Resize Handles -->
+                        <div class="absolute -top-1 -left-1 w-2 h-2 bg-white border border-slate-300"></div>
+                        <div class="absolute -top-1 -right-1 w-2 h-2 bg-white border border-slate-300"></div>
+                        <div class="absolute -bottom-1 -left-1 w-2 h-2 bg-white border border-slate-300"></div>
+                        <div class="absolute -bottom-1 -right-1 w-2 h-2 bg-white border border-slate-300"></div>
+                        <div class="absolute -top-4 left-1/2 -translate-x-1/2 text-[10px] text-slate-400 bg-white px-1">user_1</div>
+                    </div>
+                    <!-- Custom Styled Text -->
+                    <span class="font-display italic text-outline-green relative z-10 px-1">Start Free.</span>
+                </div>
+            </span>
+        </h1>
+
+        <!-- Subheadline -->
+        <p class="text-lg md:text-xl text-slate-500 max-w-2xl font-normal leading-relaxed mb-10">
+            A unified platform to organize, analyze, and optimize your workflows with clarity and speed.
+        </p>
+
+        <!-- CHAT INTERFACE (Prompt Engine) -->
+        <div class="w-full max-w-xl mx-auto mb-12 relative group">
+            <div class="absolute -inset-1 bg-gradient-to-r from-emerald-100 via-teal-50 to-emerald-100 rounded-2xl blur opacity-40 group-hover:opacity-60 transition duration-500"></div>
+            <div class="relative bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.06)] border border-slate-200 flex flex-col overflow-hidden">
+                <!-- Input Area -->
+                <div class="flex items-start p-3 gap-3">
+                    <div class="pt-2">
+                        <div class="w-6 h-6 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center">
+                            <i data-lucide="sparkles" class="w-3.5 h-3.5 fill-emerald-600"></i>
+                        </div>
+                    </div>
+                    <textarea class="w-full bg-transparent resize-none text-base text-slate-800 placeholder-slate-400 outline-none h-[56px] py-1.5" placeholder="Ask Runix to generate a workflow..."></textarea>
+                </div>
+                <!-- Toolbar -->
+                <div class="flex items-center justify-between px-3 pb-3 pt-1">
+                    <div class="flex items-center gap-2">
+                        <button class="p-2 text-slate-400 hover:text-slate-600 hover:bg-slate-50 rounded-lg transition-colors">
+                            <i data-lucide="paperclip" class="w-4 h-4"></i>
+                        </button>
+                        <button class="p-2 text-slate-400 hover:text-slate-600 hover:bg-slate-50 rounded-lg transition-colors">
+                            <i data-lucide="mic" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                    <button class="bg-emerald-950 hover:bg-black text-white p-2 rounded-lg transition-transform active:scale-95 shadow-md">
+                        <i data-lucide="arrow-up" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="text-center mt-3 text-xs text-slate-400 font-medium">
+                AI-powered prompt engine • 
+                <span class="text-emerald-600 cursor-pointer hover:underline">Try examples</span>
+            </div>
+        </div>
+
+        <!-- Original Buttons (Secondary) -->
+        <div class="flex flex-col sm:flex-row gap-4 items-center justify-center opacity-80 hover:opacity-100 transition-opacity">
+            <button class="group bg-emerald-50 text-emerald-900 border border-emerald-200 hover:border-emerald-300 px-6 py-3 rounded-xl font-medium transition-all shadow-sm flex items-center gap-2">
+                Start for free
+                <i data-lucide="arrow-right" class="w-4 h-4 opacity-0 -ml-2 group-hover:opacity-100 group-hover:ml-0 transition-all"></i>
+            </button>
+            <button class="bg-white text-slate-600 border border-slate-200 px-6 py-3 rounded-xl font-medium hover:bg-slate-50 hover:border-slate-300 transition-all shadow-[0_2px_10px_rgb(0,0,0,0.04)]">
+                Book a Demo
+            </button>
+        </div>
+
+    </main>
+
+    <!-- Footer / Social Proof -->
+    <footer class="relative z-10 w-full border-t border-slate-100/50 bg-gradient-to-b from-transparent to-white/80 py-16">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <p class="text-sm font-medium text-slate-500 mb-8">Trusted by the best</p>
+            <div class="flex flex-wrap justify-center items-center gap-x-12 gap-y-8 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+                <!-- Airplane Logo Simulation -->
+                <div class="flex items-center gap-2 font-semibold text-xl text-slate-800">
+                   <i data-lucide="plane" class="w-6 h-6"></i> airplane
+                </div>
+                <!-- Railway Logo Simulation -->
+                <div class="flex items-center gap-2 font-semibold text-xl text-slate-800">
+                    <div class="w-6 h-6 bg-slate-800 rounded-sm"></div> Railway
+                </div>
+                <!-- Resend Logo Simulation -->
+                <div class="flex items-center gap-1 font-semibold text-xl text-slate-800">
+                    <span class="font-bold">Resend</span>
+                </div>
+                <!-- CodeSandbox Logo Simulation -->
+                <div class="flex items-center gap-2 font-semibold text-xl text-slate-800">
+                    <div class="w-5 h-5 border-2 border-slate-800"></div> CodeSandbox
+                </div>
+                <!-- Clerk Logo Simulation -->
+                <div class="flex items-center gap-2 font-semibold text-xl text-slate-800">
+                    <div class="w-5 h-5 rounded-full border-4 border-slate-800 border-r-transparent rotate-45"></div> clerk
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body></html>
